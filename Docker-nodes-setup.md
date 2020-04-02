@@ -27,34 +27,35 @@ COPY ros_entrypoint.sh /      (Attention différent du tuto initial !!!)
 
 **Fichier ros_entrypoint.sh :**
 
- `#!/bin/bash`
+```
+ #!/bin/bash
 
- `set -e`
+ set -e
 
- `# setup ros environment`
+ # setup ros environment
 
- `source "/opt/ros/$ROS_DISTRO/setup.bash"`
+ source "/opt/ros/$ROS_DISTRO/setup.bash"
 
- `# setup workspace if it exists`
+ # setup workspace if it exists
 
- `if [ -n "$WORKSPACE_NAME" ]; then `
+ if [ -n "$WORKSPACE_NAME" ]; then
 
-     `if [ ! -e "/root/$WORKSPACE_NAME/devel/setup.sh" ]; then`
+     if [ ! -e "/root/$WORKSPACE_NAME/devel/setup.sh" ]; then
 
-         `previousDirectory=$(pwd)`
+         previousDirectory=$(pwd)
 
-         `cd /root/$WORKSPACE_NAME`
+         cd /root/$WORKSPACE_NAME
 
-         `catkin_make`
+         catkin_make
 
-         `cd $previousDirectory`
+         cd $previousDirectory
 
-     `fi`
-     `source "/root/$WORKSPACE_NAME/devel/setup.sh"`
- `fi`
+     fi
+     source "/root/$WORKSPACE_NAME/devel/setup.sh"
+ fi
 
- `exec "$@"`
-
+ exec "$@"
+```
 
 **Build du docker**
 
