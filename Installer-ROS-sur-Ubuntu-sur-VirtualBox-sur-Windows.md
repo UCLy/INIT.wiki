@@ -76,7 +76,7 @@ _Figure 6 : Choisir le disque de démarrage_
 
 Quand Hyper-V est activé, on peut avoir le message d&#39;erreur de la Figure 7. Dans ce cas il faut désactiver Hyper-V comme indiqué dans la section Prérequis.
 
-![](RackMultipart20200423-4-1knxp9x_html_497e47e48a988ba.png)
+![Figure1_7](https://user-images.githubusercontent.com/11695651/80087004-ccef3100-855a-11ea-9843-a91b1c881826.png)
 
 _Figure 7 : Echec_
 
@@ -84,7 +84,7 @@ _Figure 7 : Echec_
 
 Dans VirtualBox, sélectionner la machine virtuelle créée au 2.3. Cliquer sur Démarrer. Vous obtenez la fenêtre en Figure 8. Cliquer sur « Installer Ubuntu ».
 
-![](RackMultipart20200423-4-1knxp9x_html_dc36e330e62b8edf.png)
+![Figure1_8](https://user-images.githubusercontent.com/11695651/80087151-045ddd80-855b-11ea-80a9-0c6611a675da.png)
 
 _Figure 8 : Installer Ubuntu._
 
@@ -92,13 +92,13 @@ Laisser le choix de langue « English ».
 
 Dans la fenêtre « Preparing to install Ubuntu (Figure 9), il n&#39;est pas nécessaire de chocher « Install third-party software ».
 
-![](RackMultipart20200423-4-1knxp9x_html_a51d8ffc2487a625.png)
+![Figure1_9](https://user-images.githubusercontent.com/11695651/80087157-06c03780-855b-11ea-9e8c-b2cffb3df8ff.png)
 
 _Figure 9 : Preparing to install Ubuntu_
 
 Dans la fenêtre &quot;Installation type&quot; (Figure 10), Sélectionner « Erase disk ». Il s&#39;agit du disque virtuel de la machine virtuelle, non du disque physique.
 
-![](RackMultipart20200423-4-1knxp9x_html_6e40a06bd2648dc3.png)
+![Figure1_10](https://user-images.githubusercontent.com/11695651/80087160-0889fb00-855b-11ea-8126-c98616125893.png)
 
 _Figure 10 : Installation type_
 
