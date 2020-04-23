@@ -108,18 +108,17 @@ Ensuite, choose your keyboard layout: French.
 
 Menu &quot;Périphériques&quot; &quot;Insérer Image CD des Addition invités
 
-  1.
 ## Mise à jour de Ubuntu
 
 Recensement des mises à jour :
 
 Dans un terminal, taper :
 
-sudo apt update
+`sudo apt update`
 
 Mise à jour :
 
-sudo apt upgrade
+`sudo apt upgrade`
 
 # INSTALLER ROS-KINETIC
 
