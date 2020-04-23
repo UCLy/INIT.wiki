@@ -34,7 +34,7 @@ Cliquer sur le bouton « Nouvelle ».
 
 Choisir le système d&#39;exploitation (Figure 2).
 
-![](RackMultipart20200423-4-1knxp9x_html_cd2e8bd886d70c9c.png)
+![Figure1_2](https://user-images.githubusercontent.com/11695651/80086043-6fa6b000-8559-11ea-8232-04a97a25bfc7.png)
 
 _Figure 2 : Créer une machine virtuelle Ubuntu 64 bits_
 
