@@ -56,6 +56,8 @@ Pour information, la taille de la VM peut être augmentée ultérieurement mais 
 
 _Figure 5 : Gestion des machines_
 
+## Télécharger Ubuntu
+
 Télécharger une version Ubuntu (dans notre cas la 16.O4) depuis [http://releases.ubuntu.com/16.04/](http://releases.ubuntu.com/16.04/).
 
 Prendre desktop-amd64.iso
@@ -66,7 +68,7 @@ Cliquer sur le bouton « Démarrer » (Figure 5 : flèche verte).
 
 Sélectionner le disque Ubuntu téléchargé (Figure 6).
 
-![](RackMultipart20200423-4-1knxp9x_html_b9c5fb31c35681c5.png)
+![Figure1_6](https://user-images.githubusercontent.com/11695651/80086696-60743200-855a-11ea-9e02-921bb2ce4fa0.png)
 
 _Figure 6 : Choisir le disque de démarrage_
 
