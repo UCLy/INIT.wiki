@@ -123,3 +123,7 @@ Dans un terminal, taper :
 Mise à jour :
 
 `sudo apt upgrade`
+
+# Etape suivante
+
+[Configurer l'environnement de travail](Configuration-de-l'environnement-de-travail) > [2. Installer ROS Kinetic](2.-Installer-ROS-Kinetic)
