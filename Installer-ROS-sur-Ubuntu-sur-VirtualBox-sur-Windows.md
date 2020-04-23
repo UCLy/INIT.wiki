@@ -1,6 +1,6 @@
 # PREREQUIS
 
-## S&#39;assurer qu&#39;Hyper-V est désactivé.
+## S'assurer qu'Hyper-V est désactivé.
 
 Si vous avez déjà fait de la virtualisation sur votre machine (par exemple avec Docker), alors il est possible qu&#39;Hyper-V soit activé. Il faut le désactiver pour utiliser VirtualBox.
 
