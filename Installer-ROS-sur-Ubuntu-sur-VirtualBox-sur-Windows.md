@@ -40,7 +40,7 @@ _Figure 2 : Créer une machine virtuelle Ubuntu 64 bits_
 
 Augmenter la taille de la mémoire de la machine à 2048 Mo ou plus (Figure 3).
 
-![](RackMultipart20200423-4-1knxp9x_html_465504e8869d2fa9.png)
+![Figure1_3](https://user-images.githubusercontent.com/11695651/80086205-ab417a00-8559-11ea-94e4-2a9332ea288c.png)
 
 _Figure 3 : Augmenter la taille de la mémoire à 2048 Mo._
 
