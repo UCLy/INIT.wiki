@@ -46,13 +46,13 @@ _Figure 3 : Augmenter la taille de la mémoire à 2048 Mo._
 
 Augmenter la taille du fichier a 20 Gio ou plus (Figure 4).
 
-![](RackMultipart20200423-4-1knxp9x_html_b9146f24fb3a548a.png)
+![Figure1_4](https://user-images.githubusercontent.com/11695651/80086398-ef347f00-8559-11ea-900a-dfdfa842bd7d.png)
 
 _Figure 4 : Augmenter la taille du fichier à 20 Gio._
 
 Pour information, la taille de la VM peut être augmentée ultérieurement mais c&#39;est un peu compliqué. Source [http://derekmolloy.ie/resize-a-virtualbox-disk/](http://derekmolloy.ie/resize-a-virtualbox-disk/).
 
-![](RackMultipart20200423-4-1knxp9x_html_dcdefbc6fae2285f.png)
+![Figure1_5](https://user-images.githubusercontent.com/11695651/80086469-0e331100-855a-11ea-9a81-a6f291498da6.png)
 
 _Figure 5 : Gestion des machines_
 
