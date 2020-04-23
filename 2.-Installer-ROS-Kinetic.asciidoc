@@ -2,7 +2,7 @@
 
 Cette page explique comment installer ROS Kinetic dans la machine virtuelle [précédemment créée](1-Installer-un-machine-virtuelle-Ubuntu)
 
-# INSTALLER ROS-KINETIC
+# INSTALLATION
 
 A l'intérieur de la machine virtuelle, ouvir la page [http://wiki.ros.org/kinetic/Installation/Ubuntu](http://wiki.ros.org/kinetic/Installation/Ubuntu) pour copier les instructions.
 
