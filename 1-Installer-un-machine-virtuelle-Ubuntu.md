@@ -62,7 +62,7 @@ _Figure 5 : Gestion des machines_
 
 ## Télécharger Ubuntu
 
-Télécharger une version Ubuntu (dans notre cas la 16.O4) depuis [http://releases.ubuntu.com/16.04/](http://releases.ubuntu.com/16.04/).
+Télécharger une version Ubuntu (dans notre cas la 16.04) depuis [http://releases.ubuntu.com/16.04/](http://releases.ubuntu.com/16.04/).
 
 Prendre desktop-amd64.iso
 
