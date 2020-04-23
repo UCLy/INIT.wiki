@@ -1,4 +1,6 @@
-[Configurer l'environnement de travail](Configuration-de-l'environnement-de-travail) > 1 Installer un machine virtuelle Ubuntu 16.4 avec VirtualBox sur Windows
+[Configurer l'environnement de travail](Configuration-de-l'environnement-de-travail) > 1 Installer un machine virtuelle Ubuntu
+
+Cette page explique comment installer une machine virtuelle Ubuntu 16.4 en utilisant VirtualBox sous Windows 10.
 
 # PREREQUIS
 
