@@ -8,7 +8,7 @@ Accéder à la fenêtre « Activer ou désactiver les fonctionnalités Windows �
 
 La méthode peut varier en fonction de la version de Windows. Une méthode possible est : clic droit sur l&#39;icône « Windows » dans la barre des tâches. Dans le menu contextuel qui apparaît, sélectionner « Programmes et fonctionnalités ». Dans la fenêtre « Programmes et fonctionnalités », sélectionner l&#39;onglet « Activier ou désactiver des fonctionnalités Windows ». Dans la fenêtre « Fonctionnalités Windows », décocher « Hyper-V » (Figure 1).
 
-![](RackMultipart20200423-4-1knxp9x_html_a9928ea0b0553097.png)
+![Figure1_1](https://user-images.githubusercontent.com/11695651/80085749-f6a75880-8558-11ea-93fd-e4bcee75c095.png)
 
 _Figure 1 : Désactiver Hyper-V_
 
