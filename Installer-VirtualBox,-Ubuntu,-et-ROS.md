@@ -1,4 +1,4 @@
-# Prérequis
+# PREREQUIS
 
 ## S&#39;assurer qu&#39;Hyper-V est désactivé.
 
@@ -14,7 +14,7 @@ _Figure 1 : Désactiver Hyper-V_
 
 Source : [https://stackoverflow.com/questions/56823151/vt-x-is-not-available-verr-vmx-no-vmx-when-starting-ubuntu-in-virtualbox](https://stackoverflow.com/questions/56823151/vt-x-is-not-available-verr-vmx-no-vmx-when-starting-ubuntu-in-virtualbox)
 
-## Installer Oracle VirtualBox
+# INSTALLER ORACLE VIRTUALBOX
 
 ## Télécharger VirtualBox
 
@@ -80,7 +80,7 @@ Quand Hyper-V est activé, on peut avoir le message d&#39;erreur de la Figure 7.
 
 _Figure 7 : Echec_
 
-## Installer Ubuntu
+# INSTALLER UBUNTU
 
 Dans VirtualBox, sélectionner la machine virtuelle créée au 2.3. Cliquer sur Démarrer. Vous obtenez la fenêtre en Figure 8. Cliquer sur « Installer Ubuntu ».
 
@@ -121,7 +121,7 @@ Mise à jour :
 
 sudo apt upgrade
 
-## Installation de Ros-Kinetic dans la machine virtuelle
+# INSTALLER ROS-KINETIC
 
 Les instruction peuvent être copiées depuis le tutoriel [http://wiki.ros.org/kinetic/Installation/Ubuntu](http://wiki.ros.org/kinetic/Installation/Ubuntu)
 
@@ -173,7 +173,7 @@ sudo rosdep init
 
 rosdep update
 
-## CREER UN ESPACE DE TRAVAIL ROS
+# CREER UN ESPACE DE TRAVAIL ROS
 
 Faire (Figure 11) :
 
