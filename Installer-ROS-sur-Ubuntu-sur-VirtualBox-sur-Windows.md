@@ -4,9 +4,7 @@
 
 Si vous avez déjà fait de la virtualisation sur votre machine (par exemple avec Docker), alors il est possible qu&#39;Hyper-V soit activé. Il faut le désactiver pour utiliser VirtualBox.
 
-Accéder à la fenêtre « Activer ou désactiver les fonctionnalités Windows ».
-
-La méthode peut varier en fonction de la version de Windows. Une méthode possible est : clic droit sur l&#39;icône « Windows » dans la barre des tâches. Dans le menu contextuel qui apparaît, sélectionner « Programmes et fonctionnalités ». Dans la fenêtre « Programmes et fonctionnalités », sélectionner l&#39;onglet « Activier ou désactiver des fonctionnalités Windows ». Dans la fenêtre « Fonctionnalités Windows », décocher « Hyper-V » (Figure 1).
+Accéder à la fenêtre « Activer ou désactiver les fonctionnalités Windows ». La méthode peut varier en fonction de la version de Windows. Une méthode possible est : clic droit sur l&#39;icône « Windows » dans la barre des tâches. Dans le menu contextuel qui apparaît, sélectionner « Programmes et fonctionnalités ». Dans la fenêtre « Programmes et fonctionnalités », sélectionner l&#39;onglet « Activier ou désactiver des fonctionnalités Windows ». Dans la fenêtre « Fonctionnalités Windows », décocher « Hyper-V » (Figure 1).
 
 ![Figure1_1](https://user-images.githubusercontent.com/11695651/80085749-f6a75880-8558-11ea-93fd-e4bcee75c095.png)
 
