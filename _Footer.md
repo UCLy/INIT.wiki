@@ -1,4 +1,11 @@
 
+Lancer la VM.
+
+Allumer le TurtleBot3.
+
+Connecter le Turtlebot3 à la VM
+
+
 1 - Enregistrer un nœud  
 
 Après avoir programmé un nœud il faut l'enregistrer dans un répertoire (dossier), 
