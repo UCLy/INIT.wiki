@@ -60,6 +60,13 @@ Pour information, la taille de la VM peut être augmentée ultérieurement mais 
 
 _Figure 5 : Gestion des machines_
 
+
+## Configurer la VM ##
+
+L'utilisation de Gazebo nécessite une certaine puissance de calcul. Vous pouvez augmenter le nombre de coeurs alloués à la VM à 4 : 
+ 
+![Configuration VM_4coeur](https://user-images.githubusercontent.com/11695651/82649667-df23c400-9c19-11ea-9b13-12e79b3e87d0.PNG)
+
 ## Télécharger Ubuntu
 
 Télécharger une version Ubuntu (dans notre cas la 16.04) depuis [http://releases.ubuntu.com/16.04/](http://releases.ubuntu.com/16.04/).
