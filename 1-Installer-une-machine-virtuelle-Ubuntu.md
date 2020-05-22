@@ -63,7 +63,7 @@ _Figure 5 : Gestion des machines_
 
 ## Configurer la VM ##
 
-L'utilisation de Gazebo nécessite une certaine puissance de calcul. Vous pouvez augmenter le nombre de coeurs alloués à la VM à 4 : 
+L'utilisation de Gazebo nécessite une certaine puissance de calcul. Vous pouvez augmenter le nombre de coeurs alloués à la VM à 4 (menu Configuration/Système/processeurs): 
  
 ![Configuration VM_4coeur](https://user-images.githubusercontent.com/11695651/82649667-df23c400-9c19-11ea-9b13-12e79b3e87d0.PNG)
 
