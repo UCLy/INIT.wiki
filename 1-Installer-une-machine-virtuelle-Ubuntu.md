@@ -73,7 +73,7 @@ Télécharger la version **Ubuntu 16.04** depuis [http://releases.ubuntu.com/16.
 
 Prendre **desktop-amd64.iso**
 
-Attention: si un message proposant de mettre à jour Ubuntu s'affiche, il faut refuser. Il faut bien rester en Ubuntu 16.4 xenia.
+Attention: si un message proposant de mettre à jour Ubuntu s'affiche, il faut refuser. Il faut bien rester en Ubuntu 16.4 xenial.
 
 ## Démarrer la machine virtuelle
 
