@@ -69,9 +69,9 @@ L'utilisation de Gazebo nécessite une certaine puissance de calcul. Vous pouvez
 
 ## Télécharger Ubuntu
 
-Télécharger une version Ubuntu (dans notre cas la 16.04) depuis [http://releases.ubuntu.com/16.04/](http://releases.ubuntu.com/16.04/).
+Télécharger la version **Ubuntu 16.04** depuis [http://releases.ubuntu.com/16.04/](http://releases.ubuntu.com/16.04/).
 
-Prendre desktop-amd64.iso
+Prendre **desktop-amd64.iso**
 
 Attention: si un message proposant de mettre à jour Ubuntu s'affiche, il faut refuser. Il faut bien rester en Ubuntu 16.4 xenia.
 
