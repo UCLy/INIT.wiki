@@ -30,7 +30,7 @@ Voulez-vous installer ce logiciel de périphérique :
 
 - Oracle corporation Controleurs de bus US…
 
-## Créer une machine virtuelle Ubuntu (64 bits)
+## Créer une machine virtuelle qui contiendra une installation d'Ubuntu (64 bits)
 
 Ouvrir VirtualBox.
 
