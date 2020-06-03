@@ -79,8 +79,7 @@ Attention: si un message proposant de mettre à jour Ubuntu s'affiche, il faut r
 
 Cliquer sur le bouton « Démarrer » (Figure 5 : flèche verte).
 
-Dans la fenêtre "Choisissez le disque de démarrage", cliquez sur l'icone "dossier" et sélectionnez le fichier  
-ubuntu-16.04.6-desktop-amd64.iso que vous venez de downloader(Figure 6).
+Dans la fenêtre "Choisissez le disque de démarrage", cliquez sur l'icone "dossier" et sélectionnez le fichier ubuntu-16.04.6-desktop-amd64.iso que vous venez de downloader(Figure 6).
 
 ![Figure1_6](https://user-images.githubusercontent.com/11695651/80086696-60743200-855a-11ea-9e02-921bb2ce4fa0.png)
 
