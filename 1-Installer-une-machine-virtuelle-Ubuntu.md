@@ -127,11 +127,15 @@ Recensement des mises à jour :
 
 Dans un terminal, taper :
 
-`sudo apt update`
+```
+sudo apt update
+```
 
 Mise à jour :
 
-`sudo apt upgrade`
+```
+sudo apt upgrade
+```
 
 # Etape suivante
 
