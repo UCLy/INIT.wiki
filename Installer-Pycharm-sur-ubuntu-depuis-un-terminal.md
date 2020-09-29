@@ -1,0 +1,38 @@
+Cette page explique comment installer PyCharm dans ubuntu.
+
+# Téléchargement et installation
+
+`$ sudo snap install pycharm-community --classic`
+(version gratuite)
+OU
+`$ sudo snap install pycharm-professional --classic`
+(version professionnelle sous licence)
+OU
+`$ sudo snap install pycharm-educational --classic`
+(version étudiants sous licence)
+
+![commande installation](https://prnt.sc/upxdhw)
+
+#Ouvrir PyCharm depuis le terminal et configurer
+
+`$ pycharm-community`
+OU
+`$ pycharm-professional`
+OU
+`$ pycharm-educational`
+
+![Ouverture de PyCharm](https://prnt.sc/upxemy)
+
+Acceptez les conditions et cliquez sur "continue".
+![Conditions d'utilisation](https://prnt.sc/upxf34)
+
+Cliquez sur "Don't send".
+
+Appliquez le thème sombre "Darcula" et cliquez sur "Next: Featured plugins".
+![Dark mode](https://prnt.sc/upxfv8)
+
+Ne changez aucun paramètres et cliquez sur "Start using PyCharm".
+![Featured Plugins](https://prnt.sc/upxh5v)
+
+
+_sources : [linuxconfig.org](https://linuxconfig.org/how-to-install-pycharm-on-ubuntu-20-04-linux-desktop)_
