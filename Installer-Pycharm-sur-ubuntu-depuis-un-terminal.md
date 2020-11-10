@@ -40,3 +40,9 @@ Ne changez aucun paramètres et cliquez sur "Start using PyCharm".
 
 
 _sources : [linuxconfig.org](https://linuxconfig.org/how-to-install-pycharm-on-ubuntu-20-04-linux-desktop)_
+
+# Récupération du projet depuis Github
+
+Au lancement de Pycharm, sélectionner "Get from Version Control".
+
+Dans la fenêtre "Get from version control", donner l'url : 
