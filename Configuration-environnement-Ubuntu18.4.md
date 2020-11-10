@@ -19,9 +19,9 @@ S'il propose "Upgrade to version 20.4", décliner afin de bien rester en 18.4.
 Par contre faire les mises à jour de la version 18.04
 
 ```
-sudo apt-get update`
-sudo apt-get upgrade`
-sudo apt-get install update-manager-core`
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get install update-manager-core
 ```
 
 
