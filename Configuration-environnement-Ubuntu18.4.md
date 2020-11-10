@@ -1,6 +1,6 @@
-Cette page reprend la procédure de la page [1 Installer une machine virtuelle Ubuntu](https://github.com/UCLy/INIT/wiki/1-Installer-une-machine-virtuelle-Ubuntu) mais avec les changements suivants: 
-
 # Installation Ubuntu 18.04
+
+Cette section reprend la procédure de la page [1 Installer une machine virtuelle Ubuntu](https://github.com/UCLy/INIT/wiki/1-Installer-une-machine-virtuelle-Ubuntu) mais en l'adaptant pour Ubuntu 18.04 au lieu de 16.04 : 
 
 ## Télécharger Ubuntu 18.4
 
