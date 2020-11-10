@@ -28,6 +28,6 @@ Vérifier que le fichier release-upgrades a bien la dernière ligne `Prompt=lts`
 ```
 cat /etc/update-manager/release-upgrades 
 ```
+Lancer Software updater. Pour cela cliquer sur l'icone en haut à gauche et taper "updater" dans le champ de recherche.  
 
-
-
+Dans la fenêtre "Software updater" cliquer sur "Install now"
