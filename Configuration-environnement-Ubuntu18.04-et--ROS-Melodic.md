@@ -57,7 +57,7 @@ rosdep update
 ```
 ## Créer un espace de travail ROS
 
-Faire la même procédure que [Créer un espace de travail ROS](https://github.com/UCLy/INIT/wiki/2.-Installer-ROS-Kinetic#creer-un-espace-de-travail-ros)
+Faire la même procédure que [Créer un espace de travail ROS](https://github.com/UCLy/INIT/wiki/2.-Installer-ROS-Kinetic#creer-un-espace-de-travail-ros). Vous verrez `melodic` à la place de `kinetic` dans les captures d'écran mais ca ne change pas les instructions que vous devez taper. 
 
 ## Etape suivante
 
