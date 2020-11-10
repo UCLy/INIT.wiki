@@ -57,4 +57,8 @@ Faire la même procédure que [3 Installer le simulateur Turtlebot dans Gazebo](
 
 # Exécuter les interactions
 
-Dans le terminal Pycharm, taper: 
+Lancer les programmes pythons exécutables depuis le terminal Pycharm. Par exemple: 
+
+```
+./teleopNode.py
+```
