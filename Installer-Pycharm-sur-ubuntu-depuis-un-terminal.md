@@ -49,6 +49,8 @@ Au lancement de Pycharm, sélectionner "Get from version control".
 
 Dans la fenêtre "Get from version control", donner l'url : `https://github.com/UCLy/INIT.git`
 
+Cela lance le clonage du repository sur votre machine et la configuration du projet Pycharm.
+
 # Etape suivante 
 
 [Exécuter les interactions primitives](https://github.com/UCLy/INIT/wiki/4.-Installer-et-executer-les-interactions-primitives)
