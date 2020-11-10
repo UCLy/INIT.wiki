@@ -1,6 +1,11 @@
 Cette page explique comment installer l'environnement de simulation sur un PC Windows 10.
 
+Pour installer en environnement Ubuntu 16.04 et ROS Kinetic suivre cette procédure: 
+
 1. [Installer une machine virtuelle Ubuntu](1-Installer-une-machine-virtuelle-Ubuntu)
 1. [Installer ROS Kinetic](2.-Installer-ROS-Kinetic)
 1. [Installer la simulation Turtlebot dans Gazebo](3.-Installer-la-simulation-Turtlebot-dans-Gazebo)
 1. [Installer et exécuter les interactions primitives](4.-Installer-et-executer-les-interactions-primitives)
+
+Pour installer en environnement Ubuntu 18.04 et ROS Melodic suivre cette procédure: 
+
