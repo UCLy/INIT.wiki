@@ -55,5 +55,6 @@ Cela lance le clonage du repository sur votre machine et la configuration du pro
 
 Faire la même procédure que [3 Installer le simulateur Turtlebot dans Gazebo](https://github.com/UCLy/INIT/wiki/3.-Installer-la-simulation-Turtlebot-dans-Gazebo).
 
-# Executer les interactions
+# Exécuter les interactions
 
+Dans le terminal Pycharm, taper: 
