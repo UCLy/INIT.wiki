@@ -61,4 +61,4 @@ Faire la même procédure que [Créer un espace de travail ROS](https://github.c
 
 ## Etape suivante
 
-[Installer Pycharm](https://github.com/UCLy/INIT/wiki/Installer-Pycharm-sur-ubuntu-depuis-un-terminal)
+[Installer le projet Pycharm](https://github.com/UCLy/INIT/wiki/Installer-le-projet-Pycharm)
