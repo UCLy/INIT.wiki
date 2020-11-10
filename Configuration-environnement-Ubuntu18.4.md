@@ -52,4 +52,4 @@ sudo rosdep init
 rosdep update
 ```
 
-Etape suivante [Installer Pycharm](https://github.com/UCLy/INIT/wiki/Installer-Pycharm-sur-ubuntu-depuis-un-terminal)
+Etape suivante : [Installer Pycharm](https://github.com/UCLy/INIT/wiki/Installer-Pycharm-sur-ubuntu-depuis-un-terminal)
