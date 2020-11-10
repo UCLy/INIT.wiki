@@ -23,6 +23,11 @@ sudo apt-get update
 sudo apt-get upgrade
 sudo apt-get install update-manager-core
 ```
+Vérifier que le fichier release-upgrades a bien la dernière ligne `Prompt=lts` en tapant: 
+
+```
+cat /etc/update-manager/release-upgrades 
+```
 
 
 
