@@ -2,16 +2,16 @@ Cette page explique comment installer PyCharm dans ubuntu.
 
 # Téléchargement et installation
 
+Installer la version gratuite de pycharm: 
 ```
 sudo snap install pycharm-community --classic
 ```
 
-(version gratuite)
-OU
-`$ sudo snap install pycharm-professional --classic`
+Pour info, il existe aussi 
+`sudo snap install pycharm-professional --classic`
 (version professionnelle sous licence)
 OU
-`$ sudo snap install pycharm-educational --classic`
+`sudo snap install pycharm-educational --classic`
 (version étudiants sous licence)
 
 ![Screenshot_1](https://user-images.githubusercontent.com/11695651/98682990-d3ad8c00-2364-11eb-92cd-ce8e3be374d5.png)
