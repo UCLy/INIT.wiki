@@ -9,3 +9,5 @@ Pour installer en environnement Ubuntu 16.04 et ROS Kinetic suivre cette procéd
 
 Pour installer en environnement Ubuntu 18.04 et ROS Melodic suivre cette procédure: 
 
+1. [Installer Ubuntu 18.04 et ROS Melodic](https://github.com/UCLy/INIT/wiki/Installer-Ubuntu18.04-et--ROS-Melodic)
+1. [Installer le projet Pycharm](https://github.com/UCLy/INIT/wiki/Installer-le-projet-Pycharm)
