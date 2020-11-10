@@ -12,4 +12,17 @@ Suivre la procédure d'installation comme pour 16.04
 
 Quand on obtient le message "Please remove the intallation medium, then press ESNTER", il n'y a rien de spécial à faire. Juste appuyer sur ENTER.
 
-Par la suite, s'il propose "Upgrade to version 20.4", décliner afin de bien rester en 18.4
+## Installation des mises à jour
+
+S'il propose "Upgrade to version 20.4", décliner afin de bien rester en 18.4.
+
+Par contre faire les mises à jour de la version 18.04
+
+```
+sudo apt-get update`
+sudo apt-get upgrade`
+sudo apt-get install update-manager-core`
+```
+
+
+
