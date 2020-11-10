@@ -45,4 +45,4 @@ _sources : [linuxconfig.org](https://linuxconfig.org/how-to-install-pycharm-on-u
 
 Au lancement de Pycharm, sélectionner "Get from Version Control".
 
-Dans la fenêtre "Get from version control", donner l'url : 
+Dans la fenêtre "Get from version control", donner l'url : `https://github.com/UCLy/INIT.git`
