@@ -35,3 +35,4 @@ Lancer Software updater. Pour cela cliquer sur l'icone en haut à gauche et tape
 Dans la fenêtre "Software updater" cliquer sur "Install now".
 
 # Installation ROS Melodic
+(Procédure ici http://wiki.ros.org/melodic/Installation/Ubuntu)
