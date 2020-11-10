@@ -53,4 +53,6 @@ Cela lance le clonage du repository sur votre machine et la configuration du pro
 
 # Etape suivante 
 
+[Configurer l'espace de travail ROS](https://github.com/UCLy/INIT/wiki/2.-Installer-ROS-Kinetic#creer-un-espace-de-travail-ros)
+
 [Exécuter les interactions primitives](https://github.com/UCLy/INIT/wiki/4.-Installer-et-executer-les-interactions-primitives)
