@@ -37,6 +37,8 @@ Dans la fenêtre "Software updater" cliquer sur "Install now".
 # Installation ROS Melodic
 (Procédure ici http://wiki.ros.org/melodic/Installation/Ubuntu)
 
+## Installation
+
 C'est la memem procédure que [2 Installer ROS Kinetic](https://github.com/UCLy/INIT/wiki/2.-Installer-ROS-Kinetic)
 
 Toujours dans "Sofware updater", aller dans l'onglet "Ubuntu software" et vérifier que "restricted", "universe" et "multiverse" sont cochés. 
@@ -53,5 +55,10 @@ sudo apt install python-rosdep
 sudo rosdep init
 rosdep update
 ```
+## Créer un espace de travail ROS
 
-Etape suivante : [Installer Pycharm](https://github.com/UCLy/INIT/wiki/Installer-Pycharm-sur-ubuntu-depuis-un-terminal)
+Faire la même procédure que [Créer un espace de travail ROS](https://github.com/UCLy/INIT/wiki/2.-Installer-ROS-Kinetic#creer-un-espace-de-travail-ros)
+
+## Etape suivante
+
+[Installer Pycharm](https://github.com/UCLy/INIT/wiki/Installer-Pycharm-sur-ubuntu-depuis-un-terminal)
