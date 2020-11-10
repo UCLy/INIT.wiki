@@ -45,7 +45,7 @@ _sources : [linuxconfig.org](https://linuxconfig.org/how-to-install-pycharm-on-u
 
 # Récupération du projet depuis Github
 
-Au lancement de Pycharm, sélectionner "Get from Version Control".
+Au lancement de Pycharm, sélectionner "Get from version control".
 
 Dans la fenêtre "Get from version control", donner l'url : `https://github.com/UCLy/INIT.git`
 
