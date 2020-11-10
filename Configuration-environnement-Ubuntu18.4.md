@@ -30,4 +30,4 @@ cat /etc/update-manager/release-upgrades
 ```
 Lancer Software updater. Pour cela cliquer sur l'icone en haut à gauche et taper "updater" dans le champ de recherche.  
 
-Dans la fenêtre "Software updater" cliquer sur "Install now"
+Dans la fenêtre "Software updater" cliquer sur "Install now".
