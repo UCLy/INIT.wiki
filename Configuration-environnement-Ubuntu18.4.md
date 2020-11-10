@@ -37,6 +37,8 @@ Dans la fenêtre "Software updater" cliquer sur "Install now".
 # Installation ROS Melodic
 (Procédure ici http://wiki.ros.org/melodic/Installation/Ubuntu)
 
+C'est la memem procédure que [2 Installer ROS Kinetic](https://github.com/UCLy/INIT/wiki/2.-Installer-ROS-Kinetic)
+
 Toujours dans "Sofware updater", aller dans l'onglet "Ubuntu software" et vérifier que "restricted", "universe" et "multiverse" sont cochés. 
 
 ```
