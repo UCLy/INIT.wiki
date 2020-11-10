@@ -52,11 +52,3 @@ sudo rosdep init
 rosdep update
 ```
 
-# Installer TurtleBot 3
-
-```
-sudo apt-get install http://download.ros.org/downloads/turtlebot/ubuntu-14.04.2-desktop-amd64-turtlebot-RC0.iso
-```
-Installer Startup Disk Creator avec Ubuntu (icône en haut à droite)
-Installer Ubuntu avec l’iso TurtleBot	
-
