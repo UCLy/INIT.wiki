@@ -1,5 +1,7 @@
 Cette page reprend la procédure de la page [1 Installer une machine virtuelle Ubuntu](https://github.com/UCLy/INIT/wiki/1-Installer-une-machine-virtuelle-Ubuntu) mais avec les changements suivants: 
 
+# Installation Ubuntu 18.04
+
 ## Télécharger Ubuntu 18.4
 
 Télécharger **Ubuntu 18.04** depuis la page http://releases.ubuntu.com/18.04/
@@ -31,3 +33,5 @@ cat /etc/update-manager/release-upgrades
 Lancer Software updater. Pour cela cliquer sur l'icone en haut à gauche et taper "updater" dans le champ de recherche.  
 
 Dans la fenêtre "Software updater" cliquer sur "Install now".
+
+# Installation ROS Melodic
