@@ -2,7 +2,7 @@ Cette page reprend la procédure de la page [1 Installer une machine virtuelle U
 
 ## Télécharger Ubuntu 18.4
 
-Télécharger **Ubuntu 18.4** depuis la page http://releases.ubuntu.com/18.04/
+Télécharger **Ubuntu 18.04** depuis la page http://releases.ubuntu.com/18.04/
 
 Prendre **ubuntu-18.04.5-desktop-amd64.iso**
 
