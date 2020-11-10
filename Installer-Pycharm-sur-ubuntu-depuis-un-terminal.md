@@ -20,12 +20,12 @@ _Figure 1: Installation de pycharm-community_
 Ouvrir PyCharm depuis le terminal et configurer
 
 ```
-$ pycharm-community`
+pycharm-community
 ```
 OU
-`$ pycharm-professional`
+`pycharm-professional`
 OU
-`$ pycharm-educational`
+`pycharm-educational`
 
 ![Ouverture de PyCharm](https://prnt.sc/upxemy)
 
