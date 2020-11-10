@@ -51,8 +51,8 @@ Dans la fenêtre "Get from version control", donner l'url : `https://github.com/
 
 Cela lance le clonage du repository sur votre machine et la configuration du projet Pycharm.
 
-# Etape suivante 
+## Installer l'environnement de simulation
 
-[Configurer l'espace de travail ROS](https://github.com/UCLy/INIT/wiki/2.-Installer-ROS-Kinetic#creer-un-espace-de-travail-ros)
+Faire la même procédure que [3 Installer le simulateur Turtlebot dans Gazebo](https://github.com/UCLy/INIT/wiki/3.-Installer-la-simulation-Turtlebot-dans-Gazebo).
 
 [Exécuter les interactions primitives](https://github.com/UCLy/INIT/wiki/4.-Installer-et-executer-les-interactions-primitives)
