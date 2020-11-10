@@ -39,7 +39,7 @@ Dans la fenêtre "Software updater" cliquer sur "Install now".
 
 ## Installation
 
-C'est la memem procédure que [2 Installer ROS Kinetic](https://github.com/UCLy/INIT/wiki/2.-Installer-ROS-Kinetic)
+C'est la même procédure que [2 Installer ROS Kinetic](https://github.com/UCLy/INIT/wiki/2.-Installer-ROS-Kinetic). Elle est résumée ici :
 
 Toujours dans "Sofware updater", aller dans l'onglet "Ubuntu software" et vérifier que "restricted", "universe" et "multiverse" sont cochés. 
 
