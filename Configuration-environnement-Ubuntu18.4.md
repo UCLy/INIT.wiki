@@ -10,7 +10,7 @@ Prendre **ubuntu-18.04.5-desktop-amd64.iso**
 
 Suivre la procédure d'installation comme pour 16.04
 
-Quand on obtient le message "Please remove the intallation medium, then press ESNTER", il n'y a rien de spécial à faire. Juste appuyer sur ENTER.
+A la fin de la procédure quand on obtient le message "Please remove the intallation medium, then press ESNTER", il n'y a rien de spécial à faire. Juste appuyer sur ENTER.
 
 ## Installation des mises à jour
 
