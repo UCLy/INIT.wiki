@@ -7,7 +7,7 @@ Pour installer en environnement Ubuntu 16.04 et ROS Kinetic suivre cette procéd
 1. [Installer la simulation Turtlebot dans Gazebo](3.-Installer-la-simulation-Turtlebot-dans-Gazebo)
 1. [Installer et exécuter les interactions primitives](4.-Installer-et-executer-les-interactions-primitives)
 
-Pour installer en environnement Ubuntu 18.04 et ROS Melodic suivre cette procédure: 
+Pour installer en environnement Ubuntu 18.04, ROS Melodic, et Pycharm suivre cette procédure: 
 
 1. [Installer Ubuntu 18.04 et ROS Melodic](https://github.com/UCLy/INIT/wiki/Installer-Ubuntu18.04-et--ROS-Melodic)
 1. [Installer le projet Pycharm](https://github.com/UCLy/INIT/wiki/Installer-le-projet-Pycharm)
