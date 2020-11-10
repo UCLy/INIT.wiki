@@ -102,7 +102,7 @@ _Figure 8 : Installer Ubuntu._
 
 Laisser le choix de langue « English ».
 
-Dans la fenêtre « Preparing to install Ubuntu (Figure 9), il n&#39;est pas nécessaire de chocher « Install third-party software ».
+Dans la fenêtre « Preparing to install Ubuntu (Figure 9), il n&#39;est pas nécessaire de cocher « Install third-party software ».
 
 ![Figure1_9](https://user-images.githubusercontent.com/11695651/80087157-06c03780-855b-11ea-9e8c-b2cffb3df8ff.png)
 
