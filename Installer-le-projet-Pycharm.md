@@ -57,6 +57,12 @@ Faire la même procédure que [3 Installer le simulateur Turtlebot dans Gazebo](
 
 # Exécuter les interactions
 
+Lancer le simulateur Gazebo s'il ne l'est pas déjà: 
+
+```
+roslaunch turtlebot3_gazebo turtlebot3_empty_world.launch
+```
+
 Lancer les programmes pythons exécutables depuis le terminal Pycharm. Par exemple: 
 
 ```
