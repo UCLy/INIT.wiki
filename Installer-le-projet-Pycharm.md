@@ -57,7 +57,7 @@ Faire la même procédure que [3 Installer le simulateur Turtlebot dans Gazebo](
 
 # Exécuter les interactions
 
-Lancer le simulateur Gazebo depuis un terminal s'il n'est pas déjà lancé.
+Lancer le simulateur Gazebo depuis un terminal s'il n'est pas déjà lancé :
 
 ```
 roslaunch turtlebot3_gazebo turtlebot3_empty_world.launch
