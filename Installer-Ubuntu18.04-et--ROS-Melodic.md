@@ -36,7 +36,7 @@ Dans la fenêtre "Software updater" cliquer sur "Install now".
 
 ## Installer les Guest Additions
 
-Il faut installer les Guest Addtions pour avoir des fonctionnalités pratiques telles que le redimensionnement de la fenêtre. Double cliquer sur l'icone **VBox_GAs_6.1.16**. Cliquer sur le bouton **Run Software**. Redémarrer la machine virtuelle. 
+Il faut installer les Guest Addtions pour avoir des fonctionnalités pratiques telles que le redimensionnement de la fenêtre. Double cliquer sur l'icone **VBox_GAs_6.1.16**. Cliquer sur le bouton **Run Software**. Redémarrer la machine virtuelle. On peut ensuite accéder au menu "Ecran/Taille d'écran automatique".
 
 ![install_guest_edition](https://user-images.githubusercontent.com/11695651/98809774-6d853f80-241e-11eb-8046-24bf9a25c407.PNG)
 _Figure Install Guest Additions_
