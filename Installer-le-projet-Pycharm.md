@@ -51,10 +51,6 @@ Dans la fenêtre "Get from version control", donner l'url : `https://github.com/
 
 Cela lance le clonage du repository sur votre machine et la configuration du projet Pycharm.
 
-# Installer l'environnement de simulation
-
-Faire la même procédure que [3 Installer le simulateur Turtlebot dans Gazebo](https://github.com/UCLy/INIT/wiki/3.-Installer-la-simulation-Turtlebot-dans-Gazebo).
-
 # Configurer Pycharm pour executer les interactions
 
 ## Installer rospkg dans Pycharm
