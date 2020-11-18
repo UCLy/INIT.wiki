@@ -72,9 +72,9 @@ Dans cette fenêtre, saisir `rospkg`.
 Revenir dans la fenêtre _Settings Project: INIT Python Interpreter_ (Figure 2).
 
 Cliquer sur ⚙️ (à droite du champ _Python interpreter_) puis `Show All` dans le menu déroulant pour ouvrir la fenêtre _Python interpreters_.
-Sur la droite de cette fenêtre, cliquer sur le bouton représentant une arborescence de répertoires. 
+Sur la droite de cette fenêtre, cliquer sur le bouton représentant une arborescence de répertoires pour ouvrir la fenêtre _Interpreter Paths_.
 
-Cliquer sur `+` puis saisir `/opt/ros/melodic/lib/python2.7/dist-packages`.
+Cliquer sur `+` pour ouvrir la fenêtre _Select path_. Dans le champ de saisie, entrer `/opt/ros/melodic/lib/python2.7/dist-packages`. Cliquer sur Ok pour sortir des fenêtres de settings.
 
 # Exécuter les interactions
 
