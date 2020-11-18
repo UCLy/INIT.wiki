@@ -60,7 +60,7 @@ Dans Pycharm, ouvrir la fenêtre settings (Figure 2) en suivant les menus :
 File > Settings > Project: INIT > Python Interpreter 
 ```
 ![Install rospkg](https://user-images.githubusercontent.com/11695651/99514964-a2e4dc80-298c-11eb-9a1e-86f7d92861d6.PNG)
-_Figure 2 Settings Project: INIT Python Interpreter_
+_Figure 2 : Settings Project: INIT Python Interpreter_
 
 Si le lien `Install packaging tools` est présent en bas de de la liste des packages, cliquer dessus.
 
