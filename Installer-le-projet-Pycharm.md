@@ -69,9 +69,9 @@ _Figure 2 Settings Project: INIT Python Interpreter_
 Si le lien `Install packaging tools` est présent en bas de de la liste des packages, cliquer dessus.
 
 Cliquer sur le bouton `+` en haut à droite de la liste des packages (Figure 2) pour ouvrir la fenêtre _Available Packages_.
-Dans cette fenêtre saisir `rospkg`.
+Dans cette fenêtre, saisir `rospkg`.
 
-## Préciser chemin librairies ROS
+## Préciser le chemin des librairies ROS
 
 Revenir dans la fenêtre _Settings Project: INIT Python Interpreter_ (Figure 2).
 
