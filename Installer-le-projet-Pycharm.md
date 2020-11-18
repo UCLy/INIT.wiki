@@ -57,8 +57,15 @@ Faire la même procédure que [3 Installer le simulateur Turtlebot dans Gazebo](
 
 # Configurer Pycharm pour executer les interactions
 
-1. Installer paquet `rpkg`
-   - `File > Settings > Project: INIT > Python Interpreter > + >` **`rospkg`**
+## Installer le paquet `rpkg` dans pycharm
+
+Dans Pycharm, ouvrir la fenêtre settings en suivant les menus :
+```
+File > Settings > Project: INIT > Python Interpreter 
+```
+![Install rospkg](https://user-images.githubusercontent.com/11695651/99514964-a2e4dc80-298c-11eb-9a1e-86f7d92861d6.PNG)
+
+> + >` **`rospkg`**
 
 2. Préciser chemin librairies ROS
    - `File > Settings > Project: INIT > Python Interpreter > ⚙️ > Show All > 5e bouton du bas  > + >` **`/opt/ros/melodic/lib/python2.7/dist-packages`**
