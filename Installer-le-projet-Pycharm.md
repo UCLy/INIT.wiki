@@ -55,6 +55,14 @@ Cela lance le clonage du repository sur votre machine et la configuration du pro
 
 Faire la même procédure que [3 Installer le simulateur Turtlebot dans Gazebo](https://github.com/UCLy/INIT/wiki/3.-Installer-la-simulation-Turtlebot-dans-Gazebo).
 
+# Configurer Pycharm pour executer les interactions
+
+1. Installer paquet `rpkg`
+   - `File > Settings > Project: INIT > Python Interpreter > + > rospkg`
+
+
+
+
 # Exécuter les interactions
 
 Lancer le simulateur Gazebo depuis un terminal s'il n'est pas déjà lancé :
