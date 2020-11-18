@@ -65,7 +65,7 @@ File > Settings > Project: INIT > Python Interpreter
 ```
 ![Install rospkg](https://user-images.githubusercontent.com/11695651/99514964-a2e4dc80-298c-11eb-9a1e-86f7d92861d6.PNG)
 
-Si le lien `Install Packaging tools` est présent en bas de cette fenêtre, cliquer dessus.
+Si le lien `Install packaging tools` est présent en bas de de la liste des packages, cliquer dessus.
 
 Cliquer sur le bouton `+` en haut à droite de la liste des packages dans la fenêtre **Settings ** pour ouvrir la fenêtre **Available Pachages**.
 Dans cette fenêtre saisir `rospkg`
