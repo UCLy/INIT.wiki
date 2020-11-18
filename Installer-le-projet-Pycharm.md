@@ -60,6 +60,8 @@ Faire la même procédure que [3 Installer le simulateur Turtlebot dans Gazebo](
 1. Installer paquet `rpkg`
    - `File > Settings > Project: INIT > Python Interpreter > + > rospkg`
 
+2. Préciser chemin librairies ROS
+   - `File > Settings > Project: INIT > Python Interpreter > ⚙️ > Show All > 📂 > + > **/opt/ros/melodic/lib/python2.7/dist-packages**`
 
 
 
