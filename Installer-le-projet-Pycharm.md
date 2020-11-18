@@ -78,6 +78,9 @@ Lancer les programmes pythons exécutables depuis le terminal Pycharm. Par exemp
 ```
 ./teleopNode.py
 ```
+ou
+
+Lancer run dans Pycharm
 
 ![Pycharm](https://user-images.githubusercontent.com/11695651/98710289-bd62f880-2383-11eb-9be8-096c5e6ca937.PNG)
 
