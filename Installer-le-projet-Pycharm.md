@@ -68,16 +68,16 @@ _Figure 2 Settings Project: INIT Python Interpreter_
 
 Si le lien `Install packaging tools` est présent en bas de de la liste des packages, cliquer dessus.
 
-Cliquer sur le bouton `+` en haut à droite de la liste des packages (Figure 2) pour ouvrir la fenêtre **Available Packages**.
+Cliquer sur le bouton `+` en haut à droite de la liste des packages (Figure 2) pour ouvrir la fenêtre _Available Packages_.
 Dans cette fenêtre saisir `rospkg`.
 
 ## Préciser chemin librairies ROS
 
-Revenir dans la fenêtre Settings Project: INIT Python Interpreter (Figure 2).
+Revenir dans la fenêtre _Settings Project: INIT Python Interpreter_ (Figure 2).
 
-Cliquer sur ⚙️ (à droite du champ Python interpreter) puis `Show All` dans le menu déroulant pour ouvrir la fenêtre Python interpreters.
+Cliquer sur ⚙️ (à droite du champ _Python interpreter_) puis `Show All` dans le menu déroulant pour ouvrir la fenêtre _Python interpreters_.
 
-Sur la droite de cette fenêtre cliquer sur le bouton représentant une arborescence de répertoires. 
+Sur la droite de cette fenêtre, cliquer sur le bouton représentant une arborescence de répertoires. 
 
 Cliquer sur `+` et saisir `/opt/ros/melodic/lib/python2.7/dist-packages`
 
