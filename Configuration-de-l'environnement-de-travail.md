@@ -11,3 +11,6 @@ Pour installer en environnement Ubuntu 18.04, ROS Melodic, et Pycharm suivre cet
 
 1. [Installer Ubuntu 18.04 et ROS Melodic](https://github.com/UCLy/INIT/wiki/Installer-Ubuntu18.04-et--ROS-Melodic)
 1. [Installer le projet Pycharm](https://github.com/UCLy/INIT/wiki/Installer-le-projet-Pycharm)
+
+Pour récupérer la dernière version
+
