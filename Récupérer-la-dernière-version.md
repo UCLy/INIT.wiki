@@ -13,8 +13,10 @@ Si des imports de packages ont été rajoutés dans le code : click droit dessus
 
 # Ouvrir le modèle world Gazebo
 
-Placer le modèle dans `~/catkin_ws/src/trutlebot3_simulations/turtlebot3_gazeob/models`
+Placer le modèle dans `~/catkin_ws/src/trutlebot3_simulations/turtlebot3_gazeob/models`. Par exemple "La_Maisonnette" :
 
 ![la_maisonnette](https://user-images.githubusercontent.com/11695651/112011789-e44aeb80-8b28-11eb-8dc4-c9355f294a7e.PNG)
+
+Dans Gazebo, onglet Insert, ouvrir le modèle: 
 
 ![gazebo_la_maisonnette](https://user-images.githubusercontent.com/11695651/112011854-f462cb00-8b28-11eb-8c8b-f40ad53bff72.PNG)
