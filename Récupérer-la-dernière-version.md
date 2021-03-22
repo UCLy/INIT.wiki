@@ -20,3 +20,9 @@ Placer le modèle dans `~/catkin_ws/src/trutlebot3_simulations/turtlebot3_gazeob
 Dans Gazebo, onglet Insert, ouvrir le modèle: 
 
 ![gazebo_la_maisonnette](https://user-images.githubusercontent.com/11695651/112011854-f462cb00-8b28-11eb-8c8b-f40ad53bff72.PNG)
+
+## Debugger: 
+
+Attention si on clique sur "Add Path", ca ouvre une fenêtre "Open directory" à laquelle on ne peut pas toujours accéder. La fermer à partir de l'icone Gazebo sur la droite. 
+
+![Open_directory](https://user-images.githubusercontent.com/11695651/112012529-91bdff00-8b29-11eb-8489-7aac5878b09a.PNG)
