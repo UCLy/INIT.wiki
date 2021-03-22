@@ -7,4 +7,4 @@ Dans la barre d'outils Git, sélectionner la flèche bleue "Update project"
 
 ![Git_update_pycharm](https://user-images.githubusercontent.com/11695651/111967930-e8f7ab80-8af8-11eb-9aed-68555241c956.PNG)
 
-Si des packages ont été rajoutés dans le code : click droit dessus pour les importer.
+Si des imports de packages ont été rajoutés dans le code : click droit dessus pour les importer.
