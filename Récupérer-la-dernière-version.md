@@ -22,9 +22,9 @@ Dans Gazebo, onglet Insert, ouvrir le modèle:
 ![gazebo_la_maisonnette](https://user-images.githubusercontent.com/11695651/112011854-f462cb00-8b28-11eb-8c8b-f40ad53bff72.PNG)
 
 Pour bouger la caméra dans gazébo:
-Click gauche et déplacer: translation
-Click droit et déplacer: zoom
-Click molette et déplacer: rotation
+* Click gauche et déplacer: translation
+* Click droit et déplacer: zoom
+* Click molette et déplacer: rotation
 
 ## Debugger: 
 
