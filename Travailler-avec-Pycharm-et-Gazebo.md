@@ -13,7 +13,9 @@ Si des imports de packages ont été rajoutés dans le code : click droit dessus
 
 # Lancer Gazebo depuis Pycharm
 
+Lancer `roscore `depuis la fenêtre terminal de Pycharm: 
 
+![run_roscore](https://user-images.githubusercontent.com/11695651/113863988-a5fd2f80-97aa-11eb-9a03-aed3c76462cf.PNG)
 
 # Ouvrir le modèle world Gazebo
 
