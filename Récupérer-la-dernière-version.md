@@ -11,6 +11,10 @@ Dans la barre d'outils Git, sélectionner la flèche bleue "Update project"
 
 Si des imports de packages ont été rajoutés dans le code : click droit dessus pour les importer.
 
+# Lancer Gazebo depuis Pycharm
+
+
+
 # Ouvrir le modèle world Gazebo
 
 Placer le modèle dans `~/catkin_ws/src/trutlebot3_simulations/turtlebot3_gazeob/models`. Par exemple "La_Maisonnette" :
