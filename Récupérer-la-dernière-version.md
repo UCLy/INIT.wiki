@@ -1,6 +1,6 @@
 # Update projet dans Pycharm
 
-Click droit en bas à droite de la fenêtre Pycharm. Sélectionner la branche à récupérer dans le menu déroulant : 
+Click droit en bas à droite de la fenêtre Pycharm. Sélectionner la branche à récupérer dans le menu déroulant, puis faire "checkout" : 
 
 ![select_branch_turbobsn](https://user-images.githubusercontent.com/11695651/111967195-0aa46300-8af8-11eb-8683-bd4a3ff15718.PNG)
 
