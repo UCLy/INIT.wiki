@@ -11,7 +11,7 @@ Dans la barre d'outils Git, sélectionner la flèche bleue "Update project"
 
 Ou bien, dans le menu Git faire "Pull".
 
-Si des imports de packages ont été rajoutés dans le code : click droit dessus pour les importer.
+Si des imports de packages ont été rajoutés dans le code : clicker sur l'aide contextuelle (ampoule) pour les importer.
 
 # Lancer Gazebo depuis Pycharm
 
