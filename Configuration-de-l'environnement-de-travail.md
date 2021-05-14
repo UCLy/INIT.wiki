@@ -11,8 +11,4 @@ Pour installer en environnement Ubuntu 18.04, ROS Melodic, et Pycharm suivre cet
 
 1. [Installer Ubuntu 18.04 et ROS Melodic](https://github.com/UCLy/INIT/wiki/Installer-Ubuntu18.04-et--ROS-Melodic)
 1. [Installer le projet Pycharm](https://github.com/UCLy/INIT/wiki/Installer-le-projet-Pycharm)
-
-Pour récupérer la dernière version
-
-1. [Récupérer la dernière version](https://github.com/UCLy/INIT/wiki/R%C3%A9cup%C3%A9rer-la-derni%C3%A8re-version)
-2. [Lancer des programmes liés à gazebo](https://github.com/UCLy/INIT/wiki/Ex%C3%A9cuter-des-programmes-Python-depuis-Pycharm-vers-Gazebo)
+1. [Travailler avec Pycharm et Gazebo](https://github.com/UCLy/INIT/wiki/Travailler-avec-Pycharm-et-Gazebo)
