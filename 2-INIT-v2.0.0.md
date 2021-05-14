@@ -6,5 +6,7 @@ Install GAIT and the GAIT_Maze2.0 Gazebo environment as described in [Rapport_de
 
 Run the experiment in your VM following the procedure in [Lancer Gait dans la VM.pdf](https://github.com/UCLy/INIT/blob/stageHeidi/doc/StageHeidi/Lancer%20Gait%20dans%20la%20VM.pdf).
 
+Watch the demo at [https://youtu.be/YHrBSU_D8ro]
+
 It was developed by Heidi Souibki between May 2020 and July 2020 as a part of his internship at Dool Labs, and by Jianyong Xue between September 2018 and November 2021 as a part of his Ph.D. thesis.
 
