@@ -1,4 +1,4 @@
-Version v3.0.0 was developed between September 2020 and April 2021 by Romain Biziou, Gauthier CASPAR, Gianluca Lattanzi, Pierre Pellegrin. 
+Version v3.0.0 was developed between September 2020 and April 2021 by Romain Biziou, Gauthier CASPAR, Gianluca Lattanzi, and Pierre Pellegrin. 
 
 It is based upon Ubuntu 18.04 and ROS Melodic.
 
