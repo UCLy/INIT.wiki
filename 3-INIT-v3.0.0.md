@@ -6,4 +6,4 @@ Version v3.0.0 let you run a simulated Turtlebot in Gazebo controlled by a rudim
 
 [3.3 Travailler avec Pycharm et Gazebo](3.3-Travailler-avec-Pycharm-et-Gazebo)
 
-It was developed by Romain Biziou, Gauthier CASPAR, Gianluca Lattanzi, and Pierre Pellegrin between September 2020 and April 2021 as a part of their second-year project at UCLy.
+It was developed by Romain Biziou, Gauthier Caspar, Gianluca Lattanzi, and Pierre Pellegrin between September 2020 and April 2021 as a part of their second-year project at UCLy.
