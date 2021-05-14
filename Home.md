@@ -4,6 +4,7 @@ Here you will find the documentation of the different versions of the INIT proje
 
 1. [INIT v1.0.0](INIT-v1.0.0)
 1. [INIT v2.0.0](INIT-v2.0.0)
+1. [INIT v3.0.0](INIT-v3.0.0)
 
 As this is a project made by french students, most of the documentation found here will be in french and may mention things that only the students have access to.
 
