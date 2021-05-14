@@ -1,6 +1,4 @@
-Version v3.0.0 let you run a simulated Turtlebot in Gazebo controlled by a rudimentary constructivist program. It is based upon Ubuntu 18.04 and ROS Melodic.
-
-It is based upon Ubuntu 16.04 and ROS Kinetic.
+Version v1.0.0 lets you control a simulated Turtlebot in Gazebo with the keybord. It is based upon Ubuntu 16.04 and ROS Kinetic.
 
 [1.1 Installer une machine virtuelle Ubuntu](1.1-Installer-une-machine-virtuelle-Ubuntu)
 
