@@ -1,4 +1,4 @@
-Version v3.0.0 lets you run a simulated Turtlebot in Gazebo controlled by a rudimentary constructivist program. It is based upon Ubuntu 18.04 and ROS Melodic. The Video demo is [here](https://youtu.be/FDdz1atELEM).
+Version v3.0.0 lets you run a simulated Turtlebot in Gazebo controlled by a rudimentary constructivist program. It is based upon Ubuntu 18.04 and ROS Melodic. Watch the video [Demo v3.0.0](https://youtu.be/FDdz1atELEM).
 
 [3.1 Installer Ubuntu 18.04 et ROS Melodic](3.1-Installer-Ubuntu18.04-et--ROS-Melodic)
 
