@@ -5,5 +5,5 @@ Version v2.0.0 lets you run a simulated Turtlebot in Gazebo controlled by a cons
 * In Git, checkout version v2.0.0.
 * Run the experiment in your VM following the procedure in [Lancer Gait dans la VM.pdf](https://github.com/UCLy/INIT/blob/stageHeidi/doc/StageHeidi/Lancer%20Gait%20dans%20la%20VM.pdf).
 
-It was developed by Heidi Souibki between May 2020 and July 2020 as a part of his internship at Dool Labs, and by Jianyong Xue between September 2018 and November 2021 as a part of his Ph.D. thesis.
+It was developed by Heidi Souibki between May 2020 and July 2020 as a part of his internship at Doll Labs, and by Jianyong Xue between September 2018 and November 2021 as a part of his Ph.D. thesis.
 
